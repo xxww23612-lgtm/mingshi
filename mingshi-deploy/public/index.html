@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07152e"><title>铭仕 · 会员中心</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">铭仕<span> MINGSHI</span></a><a class="admin-link" href="/admin">管理后台</a></header>
+  <main class="shell">
+    <section class="hero"><div class="eyebrow">MINGSHI DIGITAL MEMBERSHIP</div><h1>铭仕会员中心</h1><p>让每一份参与与付出，都有清晰记录。</p><div class="hero-line"></div></section>
+    <section class="panel auth-panel" id="authPanel">
+      <div class="tabs"><button class="tab active" id="loginTab">会员登录</button><button class="tab" id="registerTab">注册会员</button></div>
+      <form id="authForm"><label>会员姓名（注册时填写）<input id="displayName" autocomplete="name" placeholder="请输入姓名"></label><label>邮箱地址<input id="email" type="email" required autocomplete="email" placeholder="请输入邮箱"></label><label>登录密码<input id="password" type="password" required minlength="8" autocomplete="current-password" placeholder="至少 8 位"></label><button class="primary" id="authSubmit">登录</button><p class="message" id="authMessage" role="status"></p></form>
+    </section>
+    <section class="panel hidden" id="memberPanel"><div class="member-head"><div><div class="eyebrow">MEMBER DASHBOARD</div><h2 id="memberName">会员您好</h2><p class="muted" id="memberEmail"></p></div><button class="secondary" id="logoutBtn">退出登录</button></div><div class="points-card"><span>当前可用积分</span><strong id="points">0</strong></div><h3>积分记录</h3><div id="ledger" class="ledger muted">暂时没有积分记录</div><p class="message" id="memberMessage"></p></section>
+    <footer>© <span id="year"></span> 铭仕 · 会员服务平台</footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body></html>
